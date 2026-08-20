@@ -18,7 +18,7 @@ Hello there, Folks! I'm Md Afsar, a dedicated Full Stack Web Developer with a pe
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=afsar1ansel&label=Profile%20views&color=0e75b6&style=flat" alt="afsar1ansel" /> </p>
 <img align="right" alt="Coding" width="400"  src="./pic/gif4.gif">
 <!-- <img src="https://raw.githubusercontent.com/Code-Mars/Code-Mars/output/snake.svg" alt="Snake animation" /> -->
-- 🔭 I’m currently pursuing **Full Stack Web Development**
+- 🔭 I’m currently working as **Full Stack Web Development**
 
 - Checkout my **[Resume](https://drive.google.com/file/d/1RGu1c1O29l0pLp5y19CKSUIEhU_wkJ4j/view?usp=sharing)**
 
