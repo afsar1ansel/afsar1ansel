@@ -36,133 +36,118 @@ Hello there, Folks! I'm Md Afsar, a dedicated Full Stack Web Developer with a pe
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/afsar_ansal/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-afsar-2b55a4256/) [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/) [![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/) [![!PortFolio](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://afsar1ansel.github.io/)
 
 <h2 align="left">⚡Tech Stack</h2>
-<table align="center">
-  <tbody>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://www.w3.org/html/">
-          <span>HTML5</span><br /><br />
-          <img
-            height="64px"
-             src="https://cdn.svgporn.com/logos/html-5.svg" alt="HTML5 Logo"
-          />
-        </a>
-      </td>
-        <td width="25%" align="center">
-        <a href="http://www.w3.org/TR/CSS/">
-          <span>CSS</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/css-3.svg" />
-        </a>
-      </td>
-       <td width="25%" align="center">
-        <a href="http://expressjs.com/">
-          <span>Express</span><br /><br />
-          <img
-            height="64px"
-            src="https://cdn.svgporn.com/logos/express.svg"
-          />
-        </a>
-      </td>
-      <td width="25%" align="center">
-        <a href="https://chakra-ui.com/">
-          <span>Chakra UI</span><br /><br />
-          <img height="64px" src="https://itelofilho.gallerycdn.vsassets.io/extensions/itelofilho/chakra-ui-cheatsheet/0.1.2/1602346378840/Microsoft.VisualStudio.Services.Icons.Default" alt="Chakra UI Logo" />
-        </a>
-      </td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://git-scm.com/">
-          <span>Git</span><br /><br />
-          <img
-            height="64px"
-            src="https://cdn.svgporn.com/logos/git-icon.svg"
-          />
-        </a>
-    </td>
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://www.vercel.com/">
-          <span>Vercel</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/vercel.svg" />
-        </a>
-      </td>
-      <td width="25%" align="center">
-        <a style="color: black; font-weight: bold; text-decoration: none;" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-          <span>JavaScript</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/javascript.svg" />
-        </a>
-      </td>
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://react.dev/">
-          <span>React</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/react.svg" />
-        </a>
-      </td>
-    </tr>
-    <tr valign="top">
-        <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://www.getpostman.com/">
-          <span>Postman</span><br /><br />
-          <img
-            height="64px"
-            src="https://cdn.svgporn.com/logos/postman-icon.svg"
-          />
-        </a>
-    </td>
-    <td width="25%" align="center">
-      <a style="font-weight: bold; text-decoration: none;" href="https://www.mongodb.org/">
-        <span>MongoDB</span><br /><br />
-        <img
-          height="64px"
-          src="https://cdn.svgporn.com/logos/mongodb.svg"
-        />
-      </a>
-    </td>
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://www.netlify.com/">
-          <span>Netlify</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/netlify.svg" />
-        </a>
-      </td>
-      <td width="25%" align="center">
-        <a style="font-weight: bold; text-decoration: none;" href="https://nodejs.org/">
-          <span>Node.js</span><br /><br />
-          <img height="64px" src="https://cdn.svgporn.com/logos/nodejs.svg" />
-        </a>
-      </td>
-    </tr>
 
-  </tbody>
-</table>
+
+<!-- TECH STACK -->
+
+<h2 align="center">⚡ Tech Stack & Tools</h2>
+
+<p align="center">
+  Technologies and tools I use to build, deploy and scale applications.
+</p>
+
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=dark" />
+</p>
+
+<h3 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,flask&perline=7&theme=dark" />
+</p>
+
+<h3 align="center">Databases & Storage</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase&perline=7&theme=dark" />
+</p>
+
+<h3 align="center">Mobile Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart&perline=7&theme=dark" />
+</p>
+
+<h3 align="center">Tools & Cloud</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,firebase,gcp,vscode&perline=7&theme=dark" />
+</p>
+
+<p align="center">
+  <b>Cloud & Deployment:</b>
+  DigitalOcean App Platform · DigitalOcean Spaces
+</p>
+
+<!-- END TECH STACK -->
+
 
 <br/>
 
 ## 📊 My Github Stats
 
-<!-- github status  -->
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=afsar1ansel" alt="" /></a> </p>
-<div align="center" style="display: flex; gap:50px">
-<!-- https://github-readme-stats.vercel.app/api?&hide=stars,issues&theme=radical&include_all_commits=true&cache_seconds=1800&custom_title=Your%20GitHub%20Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=afsar1ansel&theme=react&border_radius=4.6&locale=en&layout=compact&show_icons=true&count_private=true&hide_border=true&include_all_commits=true&show_icons=true" style="width: 40%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afsar1ansel&theme=react&border_radius=4.6&locale=en&layout=compact&show_icons=true" style="width: 40%" />
+<!-- ==================== GITHUB STATS ==================== -->
 
-</div>
-<div align="center" style="display: flex; ">
- 
-<img src="https://streak-stats.demolab.com?user=afsar1ansel&_border=true&theme=dark&hide_border=true&theme=react&locale=en&layout=compact" style="width: 40%" />
+<h2 align="center">📊 GitHub Analytics</h2>
 
-</div>
+<p align="center">
+  <i>A little look at what happens behind the commits.</i>
+</p>
 
- <h2 align="left">⚡Activity Graph:</h2>
-  <a><img alt="Ankit's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=afsar1ansel&bg_color=ece2f8&color=000000&line=9263d9&point=c45f5f&area=true&hide_border=true" /></a>
+<p align="center">
+  <a href="https://github.com/afsar1ansel">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api?username=afsar1ansel&show_icons=true&theme=react&hide_border=true&include_all_commits=true&rank_icon=github"
+      alt="GitHub Statistics"
+    />
+  </a>
+  <a href="https://github.com/afsar1ansel">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=afsar1ansel&layout=compact&theme=react&hide_border=true&langs_count=8"
+      alt="Most Used Languages"
+    />
+  </a>
+</p>
 
-<br> 
-<div align="center">
- <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-</div>
+<h3 align="center">🔥 Contribution Streak</h3>
 
-<hr>
+<p align="center">
+  <a href="https://github.com/afsar1ansel">
+    <img
+      src="https://streak-stats.demolab.com/?user=afsar1ansel&theme=react&hide_border=true&border_radius=10"
+      alt="GitHub Contribution Streak"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    Consistency beats intensity. Keep building. 🚀
+  </sub>
+</p>
+
+<!-- ==================== END GITHUB STATS ==================== -->
+
+
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <i>Every commit is a step forward.</i>
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=afsar1ansel&bg_color=0d1117&color=37bcf7&line=37bcf7&point=ffffff&area=true&area_color=163b50&hide_border=true&custom_title=My%20Contribution%20Graph"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
+</p>
+
+
+<!-- ================= END CONTRIBUTION ACTIVITY ================= -->
+
 
 
 
