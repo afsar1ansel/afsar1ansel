@@ -164,7 +164,6 @@ Hello there, Folks! I'm Md Afsar, a dedicated Full Stack Web Developer with a pe
 
 <hr>
 
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{afsar1ansel}/count.svg" /></p> 
-<br></div>
+
+
+
