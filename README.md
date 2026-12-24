@@ -131,19 +131,29 @@ Hello there, Folks! I'm Md Afsar, a dedicated Full Stack Web Developer with a pe
 
 <!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
-<h2 align="center">📈 Contribution Activity</h2>
+
+<h2 align="center">📈 My Coding Activity</h2>
 
 <p align="center">
-  <i>Every commit is a step forward.</i>
+  <i>A year of building, learning and shipping.</i>
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=afsar1ansel&bg_color=0d1117&color=37bcf7&line=37bcf7&point=ffffff&area=true&area_color=163b50&hide_border=true&custom_title=My%20Contribution%20Graph"
-    alt="GitHub Contribution Activity"
+    src="https://raw.githubusercontent.com/afsar1ansel/afsar1ansel/activity-assets/activity-365d.svg"
+    alt="GitHub activity over the last 365 days"
     width="100%"
   />
 </p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/afsar1ansel/afsar1ansel/activity-assets/activity-30d.svg">30 Days</a>
+  ·
+  <a href="https://raw.githubusercontent.com/afsar1ansel/afsar1ansel/activity-assets/activity-90d.svg">90 Days</a>
+  ·
+  <a href="https://raw.githubusercontent.com/afsar1ansel/afsar1ansel/activity-assets/activity-365d.svg">365 Days</a>
+</p>
+
 
 
 <!-- ================= END CONTRIBUTION ACTIVITY ================= -->
