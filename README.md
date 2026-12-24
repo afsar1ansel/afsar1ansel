@@ -10,15 +10,6 @@ Hello there, Folks! I'm Md Afsar, a dedicated Full Stack Web Developer with a pe
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 
-<p align="center">
-  <a href="#">
-    <img
-      src="https://readme-typing-svg.demolab.com/?lines=Hi!%20Myself%20Md%20Afsar%20%F0%9F%8F%BD;I%20am%20a%20Full%20Stack%20Web%20Developer;Interested%20in%20Coding%20%F0%9F%8F%83;Curious%20to%20learn%20new%20things!&font=Fira%20Code&center=true&width=440&height=45&color=%2337bcf7&vCenter=true&size=22&pause=1000"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Developer%20by%20choice.%20Debugger%20by%20force.;Turning%20coffee%20into%20code%20%26%20bugs%20into%20features.;Curious%20mind.%20Endless%20tabs.%20Infinite%20possibilities.;Building%20things%20that%20probably%20didn't%20need%20to%20exist.;Making%20the%20web%20a%20little%20more%20interesting.&font=Fira%20Code&center=true&width=650&height=60&color=%2337bcf7&vCenter=true&size=18&pause=1200&duration=3000" alt="Typing SVG" />
