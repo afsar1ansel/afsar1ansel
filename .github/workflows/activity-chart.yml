@@ -1,0 +1,50 @@
+
+name: Update GitHub Contribution Chart
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution charts
+        uses: dturovskiy/deus-commit-chart@v1
+        with:
+          username: afsar1ansel
+          token: ${{ secrets.DEUS_COMMIT_CHART_TOKEN || github.token }}
+          default-days: '365'
+          ranges: '30,90,365'
+          layout: spacious
+          output-dir: activity-dist
+
+      - name: Publish charts
+        env:
+          TARGET_BRANCH: activity-assets
+        run: |
+          set -euo pipefail
+
+          TEMP_DIR=$(mktemp -d)
+          cp -a activity-dist/. "$TEMP_DIR/"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git switch --orphan "$TARGET_BRANCH"
+
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+
+          cp -a "$TEMP_DIR"/. .
+
+          git add -A
+          git commit -m "Update contribution charts"
+          git push --force origin "$TARGET_BRANCH"
